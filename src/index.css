@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@400;600;700;800&family=Material+Symbols+Outlined:wght@100..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-electric-lime: #00f2ff;
+  --color-cyber-pink: #7000ff;
+  --color-ink-black: #050505;
+  --color-muted-gray: #888888;
+  --color-deep-navy: #08080a;
+  --color-surface-container-lowest: #050505;
+  --color-surface-container-high: #111111;
+  --color-surface-container-low: #08080a;
+  --color-surface-container: #0c0c0e;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Syne", sans-serif;
+}
+
+@layer utilities {
+  @keyframes grain {
+    0%, 100% { transform: translate(0, 0) }
+    10% { transform: translate(-5%, -10%) }
+    20% { transform: translate(-15%, 5%) }
+    30% { transform: translate(7%, -25%) }
+    40% { transform: translate(-5%, 25%) }
+    50% { transform: translate(-15%, 10%) }
+    60% { transform: translate(15%, 0%) }
+    70% { transform: translate(0%, 15%) }
+    80% { transform: translate(3%, 35%) }
+    90% { transform: translate(-10%, 10%) }
+  }
+
+  .grain-overlay {
+    position: fixed;
+    top: -100%;
+    left: -100%;
+    width: 300%;
+    height: 300%;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAhBAQShHhGJG19JtmqvZYtFlxdBCN3lLsDk1YBEs-WALQar20Eto7BRwy2rXeC9RrYi7UGaQamLUDzbmFBEb8Z4x_oCdGA6Ngzd58qe7CJwvp6bj9ablp-OzSYKFADTm4qq9h56EWYawdpcx8O806mfmy_TUDKtEYwOetfADSQzAlO6tr57v4xuYfOy7DjVUxQu971a9NNDhc1c749VI87fSn84h1o2tnAeDoYA29R_BwZzGMSLlJ8scfMIrz65VrNa6mk73TWNp8);
+    opacity: 0.04;
+    pointer-events: none;
+    z-index: 9999;
+    animation: grain 8s steps(10) infinite;
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .vertical-text {
+    writing-mode: vertical-lr;
+  }
+}
+

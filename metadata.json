@@ -1,0 +1,6 @@
+{
+  "name": "Mohammad Jaffer Vasim Baig Portfolio",
+  "description": "Interactive 3D animated portfolio for Mohammad Jaffer Vasim Baig, Data Science & AI Developer using Three.js and Framer Motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
